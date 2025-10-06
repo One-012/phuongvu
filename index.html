@@ -1,21 +1,41 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <title>Chúc mừng sinh nhật 🎂</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gửi Em, Điều Đặc Biệt Nhất!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div class="container">
-    <h1>🎉 Chúc mừng sinh nhật <span id="name">[Tên bạn ấy]</span> 🎉</h1>
-    <p class="message">Chúc bạn luôn vui vẻ, xinh đẹp và hạnh phúc bên những người yêu thương 💖</p>
-    <img src="photo.jpg" alt="Ảnh bạn ấy" class="photo">
-    <audio autoplay loop>
-      <source src="music.mp3" type="audio/mp3">
-    </audio>
-  </div>
+    <div id="start-screen">
+        <div id="start-screen-decorations"></div>
+        <h1>Gửi Phương , Người Con Gái Xinh Đẹp Nhất!</h1>
+        <p>Sẵn sàng chưa?</p>
+        <button id="play-button">Xem ngay!</button>
+    </div>
 
-  <canvas id="confetti"></canvas>
-  <script src="script.js"></script>
+    <div id="main-content" class="hidden">
+        <div id="background-image"></div>
+        <div class="overlay"></div>
+        <div id="text-container">
+            <p id="message"></p>
+        </div>
+    </div>
+
+    <div id="final-screen" class="hidden">
+        <div class="final-overlay"></div>
+        <div id="flying-elements-container">
+            </div>
+    </div>
+
+    <audio id="story-music">
+        <source src="./music/Dung-Lam-Trai-Tim-Anh-Dau-mp3.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="main-background-music" loop>
+        <source src="./music/Dung-Lam-Trai-Tim-Anh-Dau-mp3.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
 </body>
 </html>
